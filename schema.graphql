@@ -1,0 +1,16 @@
+type Departamentos {
+  id: ID!
+  nombre: String!
+  gerentes: [Gerente]
+}
+
+type Gerente {
+  id: ID!
+  nombre: String!
+  experiencia: Int!
+}
+
+type Query {
+  departamentos: [Departamentos!]!
+  gerentes: [Gerente!]!
+}
